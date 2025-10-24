@@ -1,0 +1,7 @@
+C:\DH52300042\DocFileCSV\DocFileCSV\bin\Debug\DocFileCSV.exe.config
+C:\DH52300042\DocFileCSV\DocFileCSV\bin\Debug\DocFileCSV.exe
+C:\DH52300042\DocFileCSV\DocFileCSV\bin\Debug\DocFileCSV.pdb
+C:\DH52300042\DocFileCSV\DocFileCSV\obj\Debug\DocFileCSV.csproj.AssemblyReference.cache
+C:\DH52300042\DocFileCSV\DocFileCSV\obj\Debug\DocFileCSV.csproj.CoreCompileInputs.cache
+C:\DH52300042\DocFileCSV\DocFileCSV\obj\Debug\DocFileCSV.exe
+C:\DH52300042\DocFileCSV\DocFileCSV\obj\Debug\DocFileCSV.pdb
