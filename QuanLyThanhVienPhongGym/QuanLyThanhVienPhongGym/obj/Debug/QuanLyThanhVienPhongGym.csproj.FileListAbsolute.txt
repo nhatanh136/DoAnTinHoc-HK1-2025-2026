@@ -1,0 +1,6 @@
+C:\DH52300042\QuanLyThanhVienPhongGym\QuanLyThanhVienPhongGym\obj\Debug\QuanLyThanhVienPhongGym.csproj.AssemblyReference.cache
+C:\DH52300042\QuanLyThanhVienPhongGym\QuanLyThanhVienPhongGym\obj\Debug\ThanhVien.resources
+C:\DH52300042\QuanLyThanhVienPhongGym\QuanLyThanhVienPhongGym\obj\Debug\QuanLyThanhVienPhongGym.Properties.Resources.resources
+C:\DH52300042\QuanLyThanhVienPhongGym\QuanLyThanhVienPhongGym\obj\Debug\QuanLyThanhVienPhongGym.csproj.GenerateResource.cache
+C:\DH52300042\QuanLyThanhVienPhongGym\QuanLyThanhVienPhongGym\obj\Debug\QuanLyThanhVienPhongGym.csproj.CoreCompileInputs.cache
+C:\DH52300042\QuanLyThanhVienPhongGym\QuanLyThanhVienPhongGym\obj\Debug\QuanLyThanhVienPhongGym.Form1.resources
